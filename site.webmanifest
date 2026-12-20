@@ -1,0 +1,23 @@
+{
+    "name": "Galih Ginanjar Unpam — CV Online",
+    "short_name": "Galih Ginanjar",
+    "description": "CV online Galih Ginanjar Unpam: mahasiswa S1 Sistem Informasi Universitas Pamulang, Web Developer & IT Support di Tangerang Selatan.",
+    "lang": "id",
+    "start_url": "/",
+    "scope": "/",
+    "display": "standalone",
+    "background_color": "#070714",
+    "theme_color": "#070714",
+    "icons": [
+        {
+            "src": "img/android-chrome-192x192.png",
+            "sizes": "192x192",
+            "type": "image/png"
+        },
+        {
+            "src": "img/android-chrome-512x512.png",
+            "sizes": "512x512",
+            "type": "image/png"
+        }
+    ]
+}
