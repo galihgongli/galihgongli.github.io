@@ -1,802 +1,654 @@
 <!DOCTYPE html>
-<html lang="id">
+<html lang="id" data-theme="dark">
     <head>
         <meta charset="utf-8">
-        <title>Galih Ginanjar CV - IT Support, Web Developer & Digital Marketer</title>
+        <title>Galih Ginanjar — Web Developer, IT Support &amp; Digital Marketer</title>
         <meta content="width=device-width, initial-scale=1.0" name="viewport">
-        <meta name="description" content="Curriculum Vitae Galih Ginanjar - IT Support, Web Developer, dan Digital Marketer berpengalaman. Lihat portofolio, layanan, dan kontak untuk kerjasama.">
-        <meta name="keywords" content="Galih Ginanjar CV, IT Support, Web Developer, Digital Marketer, Portfolio, Resume, Curriculum Vitae, Marketing, Programming">
+        <meta name="description" content="Galih Ginanjar — Web Developer, IT Support, dan Digital Marketer berbasis di Tangerang Selatan. Lihat keahlian, pengalaman, layanan, dan daftar harga.">
+        <meta name="keywords" content="Galih Ginanjar, Web Developer, IT Support, Digital Marketer, CV Online, Tangerang Selatan">
         <meta name="author" content="Galih Ginanjar">
-        <meta name="theme-color" content="#4f46e5">
+        <meta name="theme-color" content="#070714">
 
-        <!-- Open Graph / Facebook -->
-        <meta property="og:title" content="Galih Ginanjar - IT Support, Web Developer & Digital Marketer" />
-        <meta property="og:description" content="Profil Galih Ginanjar, IT Support, Web Developer, dan Digital Marketer berpengalaman. Lihat portofolio, layanan, dan kontak untuk kerjasama." />
-        <meta property="og:image" content="img/profile.jpg" />
-        <meta property="og:url" content="https://galihgongli.github.io/" />
-        <meta property="og:type" content="website" />
+        <!-- Open Graph -->
+        <meta property="og:title" content="Galih Ginanjar — Web Developer, IT Support &amp; Digital Marketer">
+        <meta property="og:description" content="Keahlian, pengalaman, dan layanan Galih Ginanjar. Unduh resume dan hubungi untuk kerja sama.">
+        <meta property="og:image" content="img/profile.jpg">
+        <meta property="og:url" content="https://galih-tech.my.id/">
+        <meta property="og:type" content="website">
 
-        <!-- Twitter -->
-        <meta name="twitter:title" content="Galih Ginanjar - IT Support, Web Developer & Digital Marketer" />
-        <meta name="twitter:description" content="Profil Galih Ginanjar, IT Support, Web Developer, dan Digital Marketer berpengalaman. Lihat portofolio, layanan, dan kontak untuk kerjasama." />
-        <meta name="twitter:image" content="img/profile.jpg" />
-        <meta name="twitter:card" content="summary_large_image" />
-
-        <!-- Favicon -->
         <link href="img/profile.jpg" rel="icon">
 
-        <!-- Google Fonts -->
         <link rel="preconnect" href="https://fonts.googleapis.com">
         <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-        <link href="https://fonts.googleapis.com/css2?family=Plus+Jakarta+Sans:wght@400;500;600;700;800&family=Open+Sans:300;400;600;700;800&display=swap" rel="stylesheet">
+        <link href="https://fonts.googleapis.com/css2?family=Plus+Jakarta+Sans:wght@400;500;600;700;800&family=Space+Grotesk:wght@500;600;700&display=swap" rel="stylesheet">
+        <link href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/5.15.4/css/all.min.css" rel="stylesheet">
 
-        <!-- CSS Libraries -->
-        <link href="https://stackpath.bootstrapcdn.com/bootstrap/4.4.1/css/bootstrap.min.css" rel="stylesheet">
-        <link href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/5.10.0/css/all.min.css" rel="stylesheet">
-        <link href="lib/slick/slick.css" rel="stylesheet">
-        <link href="lib/slick/slick-theme.css" rel="stylesheet">
-        <link href="lib/lightbox/css/lightbox.min.css" rel="stylesheet">
-
-        <!-- Template Stylesheet -->
         <link href="css/style.css" rel="stylesheet">
-        <style>
-            @media print {
-                @page {
-                    size: A4;
-                    margin: 20mm;
-                }
-            }
-        </style>
+        <script>
+            // Apply saved / preferred theme before first paint (no flash)
+            (function () {
+                var saved = null;
+                try { saved = localStorage.getItem("theme"); } catch (e) {}
+                var prefersDark = window.matchMedia("(prefers-color-scheme: dark)").matches;
+                document.documentElement.setAttribute("data-theme", saved || (prefersDark ? "dark" : "light"));
+            })();
+        </script>
     </head>
 
-    <body data-spy="scroll" data-target=".navbar" data-offset="51">
-        <!-- Animated glass background -->
-        <div class="glass-bg" aria-hidden="true">
-            <div class="orb orb-1"></div>
-            <div class="orb orb-2"></div>
-            <div class="orb orb-3"></div>
-            <div class="orb orb-4"></div>
+    <body>
+        <!-- Aurora background -->
+        <div class="bg" aria-hidden="true">
+            <div class="blob blob-1"></div>
+            <div class="blob blob-2"></div>
+            <div class="blob blob-3"></div>
+            <div class="blob blob-4"></div>
+            <div class="grid-overlay"></div>
         </div>
-        <div class="wrapper">
-            <div class="sidebar">
-                <div class="sidebar-header">
-                    <img src="img/profile.jpg" alt="Foto profil Galih Ginanjar">
-                    <div class="sidebar-profile">
-                        <h2>Galih Ginanjar</h2>
-                        <p>IT Support &amp; Web Developer</p>
-                        <span class="sidebar-status"><span class="status-dot"></span> Terbuka untuk peluang kerja</span>
-                    </div>
-                </div>
-                <div class="sidebar-content">
-                    <nav class="navbar navbar-expand-md bg-dark navbar-dark">
-                        <a href="#header" class="navbar-brand">Galih Ginanjar</a>
-                        <button type="button" class="navbar-toggler" data-toggle="collapse" data-target="#navbarCollapse">
-                            <span class="navbar-toggler-icon"></span>
-                        </button>
-                        <div class="collapse navbar-collapse" id="navbarCollapse">
-                            <ul class="nav navbar-nav">
-                                <li class="nav-item">
-                                    <a class="nav-link" href="#header">Beranda<i class="fa fa-home"></i></a>
-                                </li>
-                                <li class="nav-item">
-                                    <a class="nav-link" href="#about">Tentang saya<i class="fa fa-address-card"></i></a>
-                                </li>
-                                <li class="nav-item">
-                                    <a class="nav-link" href="#experience">Pengalaman<i class="fa fa-star"></i></a>
-                                </li>
-                                <li class="nav-item">
-                                    <a class="nav-link" href="#service">Layanan<i class="fa fa-tasks"></i></a>
-                                </li>
-                                <li class="nav-item">
-                                    <a class="nav-link" href="#portfolio">Portfolio<i class="fa fa-file-archive"></i></a>
-                                </li>
-                                <li class="nav-item">
-                                    <a class="nav-link" href="#contact">Kontak<i class="fa fa-envelope"></i></a>
-                                </li>
-                            </ul>
-                        </div>
-                    </nav>
-                </div>
-            <div class="sidebar-footer">
-                <div class="social-icons">
-                    <a href="https://twitter.com/9alih9on9li" target="_blank" rel="noopener noreferrer"><i class="fab fa-twitter"></i></a>
-                    <a href="https://www.facebook.com/galih.naxreggae.1/?locale=id_ID" target="_blank" rel="noopener noreferrer"><i class="fab fa-facebook-f"></i></a>
-                    <a href="https://www.linkedin.com/in/galih-ginanjar-984374179" target="_blank" rel="noopener noreferrer"><i class="fab fa-linkedin-in"></i></a>
+        <div class="cursor-glow" id="cursorGlow" aria-hidden="true"></div>
+        <div class="scroll-progress" id="scrollProgress" aria-hidden="true"></div>
+
+        <!-- ===== Navbar ===== -->
+        <header class="nav" id="topNav">
+            <div class="container nav-inner">
+                <a class="logo" href="#beranda" aria-label="Galih Ginanjar — kembali ke atas">
+                    <span class="logo-mark">G</span>
+                    <span class="logo-text">Galih<span class="logo-dot">.</span></span>
+                </a>
+
+                <nav class="nav-links" id="navLinks" aria-label="Navigasi utama">
+                    <a href="#tentang">Tentang</a>
+                    <a href="#keahlian">Keahlian</a>
+                    <a href="#pengalaman">Pengalaman</a>
+                    <a href="#layanan">Layanan</a>
+                    <a href="#harga">Harga</a>
+                    <a href="#kontak">Kontak</a>
+                </nav>
+
+                <div class="nav-actions">
+                    <button class="icon-btn theme-toggle" id="themeToggle" type="button" aria-label="Ganti tema terang/gelap">
+                        <i class="fas fa-sun icon-sun"></i>
+                        <i class="fas fa-moon icon-moon"></i>
+                    </button>
+                    <a class="btn btn-primary btn-sm nav-cta" href="cv%20Galih.pdf" download>
+                        <i class="fas fa-download"></i><span>Unduh CV</span>
+                    </a>
+                    <button class="icon-btn nav-toggle" id="navToggle" type="button" aria-label="Buka menu" aria-expanded="false" aria-controls="navLinks">
+                        <i class="fas fa-bars icon-open"></i>
+                        <i class="fas fa-times icon-close"></i>
+                    </button>
                 </div>
             </div>
-        </div>
-            <div class="content">
-                <!-- Header Start -->
-                <div class="header" id="header">
-                    <div class="content-inner">
-                        <span class="availability-badge"><span class="status-dot"></span> Terbuka untuk peluang kerja &amp; proyek freelance</span>
-                        <p>Halo, saya</p>
-                        <h1>Galih Ginanjar</h1>
-                        <h2></h2>
-                        <div class="typed-text">Web Designer, Web Developer, IT Support, Customer Service, Marketing Executive, Safety Officer, Sales Executive</div>
-                        <div class="header-stats">
-                            <div class="stat-chip">
+        </header>
+
+        <main>
+            <!-- ===== Hero ===== -->
+            <section class="hero" id="beranda">
+                <div class="container hero-grid">
+                    <div class="hero-copy">
+                        <span class="badge available" data-reveal>
+                            <span class="status-dot"></span>
+                            Terbuka untuk peluang kerja &amp; proyek freelance
+                        </span>
+
+                        <h1 class="hero-title" data-reveal>
+                            Galih<br>
+                            <span class="text-gradient">Ginanjar</span>
+                        </h1>
+
+                        <p class="hero-role" data-reveal>
+                            <span class="typed-prefix">Saya seorang</span>
+                            <span class="typed-wrap"><span id="typedRole">Web Developer</span><span class="typed-caret" aria-hidden="true"></span></span>
+                        </p>
+
+                        <p class="hero-desc" data-reveal>
+                            Profesional di bidang teknologi, pemasaran, dan keselamatan kerja — membantu
+                            bisnis tumbuh lewat website yang cepat, strategi digital yang terukur, dan
+                            dukungan IT yang andal.
+                        </p>
+
+                        <div class="hero-actions" data-reveal>
+                            <a class="btn btn-primary" href="cv%20Galih.pdf" download>
+                                <i class="fas fa-download"></i> Unduh Resume
+                            </a>
+                            <a class="btn btn-ghost" href="#kontak">
+                                <i class="fas fa-paper-plane"></i> Hubungi Saya
+                            </a>
+                        </div>
+
+                        <div class="hero-social" data-reveal aria-label="Media sosial">
+                            <a href="https://www.linkedin.com/in/galih-ginanjar-984374179" target="_blank" rel="noopener noreferrer" aria-label="LinkedIn"><i class="fab fa-linkedin-in"></i></a>
+                            <a href="https://www.instagram.com/galih_ginanjar_/" target="_blank" rel="noopener noreferrer" aria-label="Instagram"><i class="fab fa-instagram"></i></a>
+                            <a href="https://twitter.com/9alih9on9li" target="_blank" rel="noopener noreferrer" aria-label="Twitter"><i class="fab fa-twitter"></i></a>
+                            <a href="https://www.facebook.com/galih.naxreggae.1/?locale=id_ID" target="_blank" rel="noopener noreferrer" aria-label="Facebook"><i class="fab fa-facebook-f"></i></a>
+                            <a href="https://www.youtube.com/@galih_gina" target="_blank" rel="noopener noreferrer" aria-label="YouTube"><i class="fab fa-youtube"></i></a>
+                        </div>
+                    </div>
+
+                    <div class="hero-photo-wrap" data-reveal>
+                        <div class="hero-photo-card" id="photoCard">
+                            <img src="img/profile.png" alt="Galih Ginanjar" class="hero-photo">
+                        </div>
+                        <div class="float-chip chip-1" aria-hidden="true"><i class="fas fa-code"></i> Web Developer</div>
+                        <div class="float-chip chip-2" aria-hidden="true"><i class="fas fa-tools"></i> IT Support</div>
+                        <div class="float-chip chip-3" aria-hidden="true"><i class="fas fa-bullhorn"></i> Digital Marketer</div>
+                    </div>
+                </div>
+
+                <div class="container">
+                    <div class="hero-stats glass" data-reveal>
+                        <div class="stat">
+                            <strong><span data-count="4">0</span>+</strong>
+                            <span>Tahun Pengalaman</span>
+                        </div>
+                        <div class="stat">
+                            <strong><span data-count="4">0</span></strong>
+                            <span>Perusahaan</span>
+                        </div>
+                        <div class="stat">
+                            <strong><span data-count="17">0</span></strong>
+                            <span>Keahlian Terdaftar</span>
+                        </div>
+                        <div class="stat">
+                            <strong><span data-count="3.75" data-decimals="2">0</span></strong>
+                            <span>IPK S1 Sistem Informasi</span>
+                        </div>
+                    </div>
+                </div>
+            </section>
+
+            <!-- ===== Marquee ===== -->
+            <div class="marquee" aria-hidden="true">
+                <div class="marquee-track">
+                    <span>Web Developer</span><i>✦</i><span>Web Designer</span><i>✦</i><span>IT Support</span><i>✦</i><span>Digital Marketing</span><i>✦</i><span>PHP &amp; MySQL</span><i>✦</i><span>Social Media Marketing</span><i>✦</i><span>Sales Executive</span><i>✦</i><span>Customer Service</span><i>✦</i><span>Safety Officer</span><i>✦</i><span>Troubleshooting</span><i>✦</i>
+                    <span>Web Developer</span><i>✦</i><span>Web Designer</span><i>✦</i><span>IT Support</span><i>✦</i><span>Digital Marketing</span><i>✦</i><span>PHP &amp; MySQL</span><i>✦</i><span>Social Media Marketing</span><i>✦</i><span>Sales Executive</span><i>✦</i><span>Customer Service</span><i>✦</i><span>Safety Officer</span><i>✦</i><span>Troubleshooting</span><i>✦</i>
+                </div>
+            </div>
+
+            <!-- ===== Tentang ===== -->
+            <section class="section" id="tentang">
+                <div class="container">
+                    <div class="section-head" data-reveal>
+                        <span class="eyebrow">01 — Tentang Saya</span>
+                        <h2>Tentang <span class="text-gradient">Saya</span></h2>
+                    </div>
+
+                    <div class="about-grid">
+                        <div class="about-photo" data-reveal>
+                            <img src="img/about.jpg" alt="Galih Ginanjar">
+                            <div class="about-badge">
                                 <strong>4+</strong>
-                                <span>Tahun Pengalaman</span>
+                                <span>Tahun<br>Pengalaman</span>
                             </div>
-                            <div class="stat-chip">
-                                <strong>4</strong>
-                                <span>Perusahaan</span>
-                            </div>
-                            <div class="stat-chip">
-                                <strong>3,75</strong>
-                                <span>IPK S1 Sistem Informasi</span>
+                        </div>
+
+                        <div class="about-copy" data-reveal>
+                            <p>
+                                Profesional berpengalaman di bidang pemasaran, penjualan, teknologi, dan keselamatan kerja, dengan keahlian yang luas dan terintegrasi. Terampil dalam menyusun strategi pemasaran, menjalankan kampanye digital maupun offline, serta melakukan riset dan analisis pasar untuk mendorong pertumbuhan penjualan dan meningkatkan kesadaran merek.
+                            </p>
+                            <p>
+                                Memiliki kompetensi teknis di bidang digital marketing, social media marketing, pemrograman web (PHP, HTML), pembuatan website, serta troubleshooting sistem komputer. Menguasai berbagai tools dan platform seperti PhpMyAdmin, Microsoft Visual Studio Code, dan Google Formulir, serta memiliki pemahaman yang baik dalam back-end development.
+                            </p>
+
+                            <ul class="about-facts">
+                                <li><i class="fas fa-map-marker-alt"></i> BSD, Tangerang Selatan</li>
+                                <li><i class="fas fa-envelope"></i> galihscorpio3@gmail.com</li>
+                                <li><i class="fas fa-briefcase"></i> IT Support &amp; Web Developer</li>
+                            </ul>
+
+                            <div class="hero-actions">
+                                <a class="btn btn-primary" href="#pengalaman"><i class="fas fa-arrow-down"></i> Lihat Pengalaman</a>
+                                <a class="btn btn-ghost" href="#layanan">Lihat Layanan</a>
                             </div>
                         </div>
                     </div>
                 </div>
-                <!-- Header End -->
-                
-                <!-- Large Button Start -->
-                <div class="large-btn">
-                    <div class="content-inner">
-<a class="btn" href="cv Galih.pdf" id="printResume" download><i class="fa fa-download"></i> Unduh Resume (PDF)</a>
-<a class="btn" href="mailto:galihscorpio3@gmail.com"><i class="fa fa-paper-plane"></i> Hubungi Saya</a>
-                    </div>
-                </div>
-                <!-- Large Button End -->
-                
-                <!-- About Start -->
-                <div class="about" id="about">
-                    <div class="content-inner">
-                        <div class="content-header">
-                            <h1>Curriculum Vitae Galih Ginanjar</h1>
-                            <h2>IT Support, Web Developer & Digital Marketer</h2>
-                        </div>
-                        <div class="row align-items-center">
-                            <div class="col-md-6 col-lg-5">
-                                <img src="img/about.jpg" alt="Galih Ginanjar">
-                            </div>
-                            <div class="col-md-6 col-lg-7">
-                                <p>
-                                    Profesional berpengalaman di bidang pemasaran, penjualan, teknologi, dan keselamatan kerja, dengan keahlian yang luas dan terintegrasi. Terampil dalam menyusun strategi pemasaran, menjalankan kampanye digital maupun offline, serta melakukan riset dan analisis pasar untuk mendorong pertumbuhan penjualan dan meningkatkan kesadaran merek. Berpengalaman dalam mencari prospek, melakukan negosiasi, serta memberikan pelayanan pelanggan yang prima untuk membangun hubungan jangka panjang.
-                                </p>
-                                <p>
-                                    Memiliki kompetensi teknis di bidang digital marketing, social media marketing, pemrograman web (PHP, HTML), pembuatan website, serta troubleshooting sistem komputer. Menguasai berbagai tools dan platform seperti PhpMyAdmin, Microsoft Visual Studio Code, dan Google Formulir, serta memiliki pemahaman yang baik dalam back-end development.
-                                </p>
-                                <a class="btn" href="mailto:galihscorpio3@gmail.com"><i class="fa fa-paper-plane"></i> Hubungi Saya</a>
-                            </div>
-                        </div>
-                        <div class="row">
-                            <div class="col-md-6">
-                                <div class="skills">
-                                <div class="skill-name">
-                                    <p>Digital Marketing</p><p>85%</p>
-                                </div>
-                                <div class="progress">
-                                    <div class="progress-bar" role="progressbar" aria-valuenow="85" aria-valuemin="0" aria-valuemax="100"></div>
-                                </div>
+            </section>
 
-                                <div class="skill-name">
-                                    <p>Social Media Marketing</p><p>80%</p>
-                                </div>
-                                <div class="progress">
-                                    <div class="progress-bar" role="progressbar" aria-valuenow="80" aria-valuemin="0" aria-valuemax="100"></div>
-                                </div>
-
-                                <div class="skill-name">
-                                    <p>Riset dan Analisis Pasar</p><p>75%</p>
-                                </div>
-                                <div class="progress">
-                                    <div class="progress-bar" role="progressbar" aria-valuenow="75" aria-valuemin="0" aria-valuemax="100"></div>
-                                </div>
-
-                                <div class="skill-name">
-                                    <p>Perangkat Lunak Komputer</p><p>80%</p>
-                                </div>
-                                <div class="progress">
-                                    <div class="progress-bar" role="progressbar" aria-valuenow="80" aria-valuemin="0" aria-valuemax="100"></div>
-                                </div>
-
-                                <div class="skill-name">
-                                    <p>Perangkat Keras Komputer</p><p>75%</p>
-                                </div>
-                                <div class="progress">
-                                    <div class="progress-bar" role="progressbar" aria-valuenow="75" aria-valuemin="0" aria-valuemax="100"></div>
-                                </div>
-
-                                <div class="skill-name">
-                                    <p>PhpMyAdmin</p><p>70%</p>
-                                </div>
-                                <div class="progress">
-                                    <div class="progress-bar" role="progressbar" aria-valuenow="70" aria-valuemin="0" aria-valuemax="100"></div>
-                                </div>
-
-                                <div class="skill-name">
-                                    <p>Pembuatan Website</p><p>85%</p>
-                                </div>
-                                <div class="progress">
-                                    <div class="progress-bar" role="progressbar" aria-valuenow="85" aria-valuemin="0" aria-valuemax="100"></div>
-                                </div>
-
-                                <div class="skill-name">
-                                    <p>PHP</p><p>75%</p>
-                                </div>
-                                <div class="progress">
-                                    <div class="progress-bar" role="progressbar" aria-valuenow="75" aria-valuemin="0" aria-valuemax="100"></div>
-                                </div>
-                                </div>
-                            </div>
-
-                            <div class="col-md-6">
-                                <div class="skills">
-                                <div class="skill-name">
-                                    <p>HTML</p><p>85%</p>
-                                </div>
-                                <div class="progress">
-                                    <div class="progress-bar" role="progressbar" aria-valuenow="85" aria-valuemin="0" aria-valuemax="100"></div>
-                                </div>
-
-                                <div class="skill-name">
-                                    <p>Troubleshooting Sistem Komputer</p><p>80%</p>
-                                </div>
-                                <div class="progress">
-                                    <div class="progress-bar" role="progressbar" aria-valuenow="80" aria-valuemin="0" aria-valuemax="100"></div>
-                                </div>
-
-                                <div class="skill-name">
-                                    <p>Komunikasi dan Kerja Tim</p><p>90%</p>
-                                </div>
-                                <div class="progress">
-                                    <div class="progress-bar" role="progressbar" aria-valuenow="90" aria-valuemin="0" aria-valuemax="100"></div>
-                                </div>
-
-                                <div class="skill-name">
-                                    <p>Keselamatan Kerja</p><p>85%</p>
-                                </div>
-                                <div class="progress">
-                                    <div class="progress-bar" role="progressbar" aria-valuenow="85" aria-valuemin="0" aria-valuemax="100"></div>
-                                </div>
-
-                                <div class="skill-name">
-                                    <p>Investigasi dan Pencegahan Risiko</p><p>80%</p>
-                                </div>
-                                <div class="progress">
-                                    <div class="progress-bar" role="progressbar" aria-valuenow="80" aria-valuemin="0" aria-valuemax="100"></div>
-                                </div>
-
-                                <div class="skill-name">
-                                    <p>Visual Studio Code</p><p>85%</p>
-                                </div>
-                                <div class="progress">
-                                    <div class="progress-bar" role="progressbar" aria-valuenow="85" aria-valuemin="0" aria-valuemax="100"></div>
-                                </div>
-
-                                <div class="skill-name">
-                                    <p>Back End Web Development</p><p>80%</p>
-                                </div>
-                                <div class="progress">
-                                    <div class="progress-bar" role="progressbar" aria-valuenow="80" aria-valuemin="0" aria-valuemax="100"></div>
-                                </div>
-
-                                <div class="skill-name">
-                                    <p>Pelayanan Pelanggan</p><p>90%</p>
-                                </div>
-                                <div class="progress">
-                                    <div class="progress-bar" role="progressbar" aria-valuenow="90" aria-valuemin="0" aria-valuemax="100"></div>
-                                </div>
-
-                                <div class="skill-name">
-                                    <p>Google Formulir</p><p>85%</p>
-                                </div>
-                                <div class="progress">
-                                    <div class="progress-bar" role="progressbar" aria-valuenow="85" aria-valuemin="0" aria-valuemax="100"></div>
-                                </div>
-                                </div>
-                            </div>
-                        </div>
-                    </div>
-                </div>
-                <!-- About End -->
-                
-                <!-- Education Start -->
-                <div class="education" id="education">
-                    <div class="content-inner">
-                        <div class="content-header">
-                            <h2>Pendidikan</h2>
-                        </div>
-                        <div class="row align-items-center">
-                            <div class="col-md-6">
-                                <div class="edu-col">
-                                    <span>2022 – Saat ini</span>
-                                    <h3>Universitas Pamulang</h3>
-                                    <p><em>S1 Sistem Informasi IPK 3,75</em></p>
-                                </div>
-                            </div>
-                            <div class="col-md-6">
-                                <div class="edu-col">
-                                    <span>2014 – 2017</span>
-                                    <h3>SMK NEGERI 3 PANDEGLANG</h3>
-                                    <p><em>Nautika Kapal Penangkap Ikan NILAI 80.</em></p>
-                                </div>
-                            </div>
-                        </div>
-                    </div>
-                </div>
-                <!-- Education Start -->
-                
-                <!-- Experience Start -->
-                <div class="experience" id="experience">
-                    <div class="content-inner">
-                        <div class="content-header">
-                            <h2>Pengalaman Kerja</h2>
-                        </div>
-                        <div class="row align-items-center">
-                            <div class="col-md-6">
-                                <div class="exp-col">
-                                    <span>01-Des-2024 <i>to</i> 30-Apr-2025</span>
-                                    <h3>PT Powertel</h3>
-                                    <h4>BSD, Tangerang Selatan</h4>
-                                    <h5>Web Developer (Sistem Informasi Pengajuan Pemasangan WiFi)</h5>
-                                    <p>Merancang dan mengembangkan sistem informasi pengajuan pemasangan WiFi berbasis web menggunakan PHP dan MySQL. Mengimplementasikan metode Agile untuk memastikan efektivitas pada setiap tahapan pengembangan. Sistem ini mencakup fitur manajemen data pengguna dan pelaporan pengajuan yang memudahkan pengelolaan serta analisis data.</p>
-                                </div>
-                            </div>
-<div class="col-md-6">
-                                <div class="exp-col">
-                                    <span>01-Jun-2023 <i>to</i> 31-Jul-2024</span>
-                                    <h3>PT Bioplast Unggul</h3>
-                                    <h4>Tangerang, Indonesia</h4>
-                                    <h5>Marketing Executive</h5>
-                                    <p>Menyusun strategi pemasaran dengan menentukan target audiens dan saluran promosi yang tepat untuk meningkatkan kesadaran merek dan jangkauan pasar.
-                                        Melakukan riset pasar serta analisis tren dan perilaku konsumen untuk mendukung keputusan pemasaran yang lebih efektif dan meningkatkan daya saing.
-                                        Mengelola kampanye digital dan offline serta membangun hubungan pelanggan untuk meningkatkan interaksi, loyalitas, dan pertumbuhan penjualan.</p>
-                                    </div>
-                                </div>
-<div class="col-md-6">
-                                <div class="exp-col">
-                                    <span>01-Oct-2021 <i>to</i> 31-Oct-2022</span>
-                                    <h3>PT Info Optima Komputasi</h3>
-                                    <h4>Tangerang Selatan, Indonesia</h4>
-                                    <h5>Sales Executive</h5>
-                                    <p>
-                                    Mengidentifikasi prospek baru dan membangun hubungan dengan pelanggan. Melakukan presentasi, negosiasi, dan closing penjualan sesuai kebutuhan pelanggan. Memberikan layanan purna jual, menangani keluhan, dan menjaga hubungan baik dengan pelanggan untuk meningkatkan loyalitas dan kepuasan.
-                                    </p>
-
-                                </div>
-                            </div>
-<div class="col-md-6">
-                                    <div class="exp-col">
-                                    <span>01-Oct-2019 <i>to</i> 30-Sep-2021</span>
-                                    <h3>PT. Menaratama Samudera Indah</h3>
-                                    <h4>Jakarta Pusat, Indonesia</h4>
-                                    <h5>Safety Officer</h5>
-                                    <p>
-                                    Melakukan inspeksi peralatan keselamatan dan memastikan kepatuhan terhadap prosedur keamanan di kapal. Memberikan pelatihan kepada awak kapal mengenai tindakan darurat dan prosedur evakuasi. Mengidentifikasi potensi bahaya, menyelidiki kecelakaan, dan menerapkan langkah pencegahan untuk mengurangi risiko.
-                                    </p>
-                                    </div>
-                                </div>
-                        </div>
-                    </div>
-                </div>
-                <!-- Experience Start -->
-                
-                <!-- Service Start -->
-                <div class="service" id="service">
-                    <div class="content-inner">
-                        <div class="content-header">
-                            <h2>Layanan</h2>
-                        </div>
-                        <p>Setiap tantangan di tempat kerja adalah peluang untuk tumbuh dan membuktikan diri.</p>
-                        <div class="row">
-                            <div class="col-md-4">
-                                <div class="srv-col">
-                                    <i class="fa fa-paint-brush"></i>
-                                    <h3>Desain Web</h3>
-                                    <p>Menyediakan desain website yang menarik dan responsif sesuai kebutuhan klien.</p>
-                                </div>
-                            </div>
-                            <div class="col-md-4">
-                                <div class="srv-col">
-                                    <i class="fa fa-code"></i>
-                                    <h3>Pengembangan Web</h3>
-                                    <p>Mengembangkan website dengan teknologi terbaru untuk performa dan fungsionalitas optimal.</p>
-                                </div>
-                            </div>
-                            <div class="col-md-4">
-                                <div class="srv-col">
-                                    <i class="fa fa-bullhorn"></i>
-                                    <h3>Pemasaran Digital</h3>
-                                    <p>Membantu mempromosikan produk dan layanan melalui strategi pemasaran digital yang efektif dan terukur.</p>
-                                </div>
-                            </div>
-                        </div>
-                    </div>
-                </div>
-
-                <!-- Tabel Harga Start -->
-                <div class="price-table container my-5">
-                    <div class="content-header">
-                        <h2>Daftar Harga Layanan</h2>
+            <!-- ===== Keahlian (Bento) ===== -->
+            <section class="section" id="keahlian">
+                <div class="container">
+                    <div class="section-head" data-reveal>
+                        <span class="eyebrow">02 — Keahlian</span>
+                        <h2>Keahlian <span class="text-gradient">Saya</span></h2>
+                        <p class="section-desc">Kombinasi teknologi, pemasaran, dan soft skill — dikelompokkan dalam empat bidang utama.</p>
                     </div>
 
-                    <h3>WEBSITE CV ONLINE</h3>
-                    <div class="table-responsive glass-table-wrap"><table class="table mb-0">
-                        <thead class="thead-dark">
-                            <tr>
-                                <th>Paket</th>
-                                <th>Harga Baru</th>
-                                <th>Fitur</th>
-                            </tr>
-                        </thead>
-                        <tbody>
-                            <tr>
-                                <td>Basic CV Web</td>
-                                <td>Rp 350.000</td>
-                                <td>
-                                    1 halaman profil (template), link media sosial, 1 revisi
-                                </td>
-                            </tr>
-                            <tr>
-                                <td>Pro CV Web</td>
-                                <td>Rp 750.000</td>
-                                <td>
-                                    Desain semi-custom, portofolio & download CV PDF, tombol WhatsApp, 2 revisi
-                                </td>
-                            </tr>
-                            <tr>
-                                <td>Premium CV Web</td>
-                                <td>Rp 1.100.000</td>
-                                <td>
-                                    Desain full custom, halaman portofolio interaktif + form kontak, SEO dasar, revisi bebas (30 hari)
-                                </td>
-                            </tr>
-                        </tbody>
-                    </table></div>
+                    <div class="bento">
+                        <article class="bento-card glass span-7" data-reveal>
+                            <div class="bento-head">
+                                <span class="icon-tile tile-violet"><i class="fas fa-code"></i></span>
+                                <div>
+                                    <h3>Web Development</h3>
+                                    <p>PHP, HTML, database, dan tools pengembangan web modern</p>
+                                </div>
+                            </div>
+                            <div class="skill" data-value="85"><div class="skill-name"><span>Pembuatan Website</span><span>85%</span></div><div class="bar"><i></i></div></div>
+                            <div class="skill" data-value="85"><div class="skill-name"><span>HTML</span><span>85%</span></div><div class="bar"><i></i></div></div>
+                            <div class="skill" data-value="75"><div class="skill-name"><span>PHP</span><span>75%</span></div><div class="bar"><i></i></div></div>
+                            <div class="skill" data-value="80"><div class="skill-name"><span>Back End Web Development</span><span>80%</span></div><div class="bar"><i></i></div></div>
+                            <div class="skill" data-value="85"><div class="skill-name"><span>Visual Studio Code</span><span>85%</span></div><div class="bar"><i></i></div></div>
+                            <div class="skill" data-value="70"><div class="skill-name"><span>PhpMyAdmin</span><span>70%</span></div><div class="bar"><i></i></div></div>
+                        </article>
 
-                    <h3>WEBSITE COMPANY PROFILE</h3>
-                    <div class="table-responsive glass-table-wrap"><table class="table mb-0">
-                        <thead class="thead-dark">
-                            <tr>
-                                <th>Paket</th>
-                                <th>Harga Baru</th>
-                                <th>Fitur</th>
-                            </tr>
-                        </thead>
-                        <tbody>
-                            <tr>
-                                <td>Basic Company</td>
-                                <td>Rp 1.200.000</td>
-                                <td>
-                                    3 halaman (Home, Tentang, Kontak), template desain, 1 revisi
-                                </td>
-                            </tr>
-                            <tr>
-                                <td>Pro Company</td>
-                                <td>Rp 2.100.000</td>
-                                <td>
-                                    5 halaman (Home, Tentang, Layanan, Galeri, Kontak), form kontak, Google Maps, SEO dasar, 2 revisi
-                                </td>
-                            </tr>
-                            <tr>
-                                <td>Premium Company</td>
-                                <td>Rp 3.300.000</td>
-                                <td>
-                                    6–10 halaman + blog, desain full custom + CMS, copywriting ringan, revisi bebas (30 hari)
-                                </td>
-                            </tr>
-                        </tbody>
-                    </table></div>
+                        <article class="bento-card glass span-5" data-reveal>
+                            <div class="bento-head">
+                                <span class="icon-tile tile-cyan"><i class="fas fa-bullhorn"></i></span>
+                                <div>
+                                    <h3>Digital Marketing</h3>
+                                    <p>Strategi pemasaran &amp; analisis pasar</p>
+                                </div>
+                            </div>
+                            <div class="skill" data-value="85"><div class="skill-name"><span>Digital Marketing</span><span>85%</span></div><div class="bar"><i></i></div></div>
+                            <div class="skill" data-value="80"><div class="skill-name"><span>Social Media Marketing</span><span>80%</span></div><div class="bar"><i></i></div></div>
+                            <div class="skill" data-value="75"><div class="skill-name"><span>Riset dan Analisis Pasar</span><span>75%</span></div><div class="bar"><i></i></div></div>
+                        </article>
 
-                    <h3>WEBSITE SEKOLAH</h3>
-                    <div class="table-responsive glass-table-wrap"><table class="table mb-0">
-                        <thead class="thead-dark">
-                            <tr>
-                                <th>Paket</th>
-                                <th>Harga Baru</th>
-                                <th>Fitur</th>
-                            </tr>
-                        </thead>
-                        <tbody>
-                            <tr>
-                                <td>Basic Sekolah</td>
-                                <td>Rp 1.800.000</td>
-                                <td>
-                                    4 halaman (Beranda, Profil, Galeri, Kontak), template edukasi, 1 revisi
-                                </td>
-                            </tr>
-                            <tr>
-                                <td>Pro Sekolah</td>
-                                <td>Rp 2.900.000</td>
-                                <td>
-                                    6–8 halaman (Berita, Agenda, PPDB Online), admin panel dasar, galeri & dokumen, 3 revisi
-                                </td>
-                            </tr>
-                            <tr>
-                                <td>Premium Sekolah</td>
-                                <td>Rp 4.500.000</td>
-                                <td>
-                                    Fitur lengkap: berita, kalender, galeri, PPDB, dll, CMS multi-user, dashboard admin custom, revisi bebas (30 hari)
-                                </td>
-                            </tr>
-                        </tbody>
-                    </table></div>
-                    <p><strong>Catatan:</strong></p>
-                    <ul>
-                        <li>Harga belum termasuk biaya domain & hosting.</li>
-                        <li>Hosting dan domain dapat disediakan sesuai kebutuhan dengan biaya tambahan.</li>
-                        <li>Estimasi waktu pengerjaan bervariasi berdasarkan paket.</li>
-                    </ul>
+                        <article class="bento-card glass span-5" data-reveal>
+                            <div class="bento-head">
+                                <span class="icon-tile tile-emerald"><i class="fas fa-tools"></i></span>
+                                <div>
+                                    <h3>IT Support</h3>
+                                    <p>Perangkat keras, perangkat lunak &amp; troubleshooting</p>
+                                </div>
+                            </div>
+                            <div class="skill" data-value="80"><div class="skill-name"><span>Troubleshooting Sistem Komputer</span><span>80%</span></div><div class="bar"><i></i></div></div>
+                            <div class="skill" data-value="80"><div class="skill-name"><span>Perangkat Lunak Komputer</span><span>80%</span></div><div class="bar"><i></i></div></div>
+                            <div class="skill" data-value="75"><div class="skill-name"><span>Perangkat Keras Komputer</span><span>75%</span></div><div class="bar"><i></i></div></div>
+                            <div class="skill" data-value="85"><div class="skill-name"><span>Google Formulir</span><span>85%</span></div><div class="bar"><i></i></div></div>
+                        </article>
+
+                        <article class="bento-card glass span-7" data-reveal>
+                            <div class="bento-head">
+                                <span class="icon-tile tile-amber"><i class="fas fa-users"></i></span>
+                                <div>
+                                    <h3>Soft Skill &amp; Keselamatan Kerja</h3>
+                                    <p>Komunikasi, pelayanan pelanggan, dan K3</p>
+                                </div>
+                            </div>
+                            <div class="skill" data-value="90"><div class="skill-name"><span>Komunikasi dan Kerja Tim</span><span>90%</span></div><div class="bar"><i></i></div></div>
+                            <div class="skill" data-value="90"><div class="skill-name"><span>Pelayanan Pelanggan</span><span>90%</span></div><div class="bar"><i></i></div></div>
+                            <div class="skill" data-value="85"><div class="skill-name"><span>Keselamatan Kerja</span><span>85%</span></div><div class="bar"><i></i></div></div>
+                            <div class="skill" data-value="80"><div class="skill-name"><span>Investigasi dan Pencegahan Risiko</span><span>80%</span></div><div class="bar"><i></i></div></div>
+                        </article>
+                    </div>
                 </div>
-                <!-- Tabel Harga End -->
-                
-                <!-- Portfolio Start -->
-                <div class="portfolio" id="portfolio" style="display:none;">
-                    <div class="content-inner">
-                        <div class="content-header">
-                            <h2>Portfolio</h2>
-                        </div>
-                        <div class="row">
-                            <div class="col-lg-12">
-                                <ul id="portfolio-flters">
-                                    <li data-filter="*" class="filter-active">All</li>
-                                    <li data-filter=".web-des">Design</li>
-                                    <li data-filter=".web-dev">Development</li>
-                                    <li data-filter=".dig-mar">Marketing</li>
+            </section>
+
+            <!-- ===== Pengalaman ===== -->
+            <section class="section" id="pengalaman">
+                <div class="container">
+                    <div class="section-head" data-reveal>
+                        <span class="eyebrow">03 — Pengalaman</span>
+                        <h2>Pengalaman <span class="text-gradient">Kerja</span></h2>
+                        <p class="section-desc">Setiap tantangan di tempat kerja adalah peluang untuk tumbuh dan membuktikan diri.</p>
+                    </div>
+
+                    <div class="timeline">
+                        <article class="timeline-item" data-reveal>
+                            <span class="timeline-dot"></span>
+                            <div class="timeline-card glass">
+                                <span class="date-pill">Des 2024 — Apr 2025</span>
+                                <h3>PT Powertel</h3>
+                                <p class="t-location"><i class="fas fa-map-marker-alt"></i> BSD, Tangerang Selatan</p>
+                                <p class="t-role">Web Developer — Sistem Informasi Pengajuan Pemasangan WiFi</p>
+                                <p>Merancang dan mengembangkan sistem informasi pengajuan pemasangan WiFi berbasis web menggunakan PHP dan MySQL. Mengimplementasikan metode Agile untuk memastikan efektivitas pada setiap tahapan pengembangan. Sistem ini mencakup fitur manajemen data pengguna dan pelaporan pengajuan yang memudahkan pengelolaan serta analisis data.</p>
+                            </div>
+                        </article>
+
+                        <article class="timeline-item" data-reveal>
+                            <span class="timeline-dot"></span>
+                            <div class="timeline-card glass">
+                                <span class="date-pill">Jun 2023 — Jul 2024</span>
+                                <h3>PT Bioplast Unggul</h3>
+                                <p class="t-location"><i class="fas fa-map-marker-alt"></i> Tangerang, Indonesia</p>
+                                <p class="t-role">Marketing Executive</p>
+                                <p>Menyusun strategi pemasaran dengan menentukan target audiens dan saluran promosi yang tepat untuk meningkatkan kesadaran merek dan jangkauan pasar. Melakukan riset pasar serta analisis tren dan perilaku konsumen untuk mendukung keputusan pemasaran yang lebih efektif dan meningkatkan daya saing. Mengelola kampanye digital dan offline serta membangun hubungan pelanggan untuk meningkatkan interaksi, loyalitas, dan pertumbuhan penjualan.</p>
+                            </div>
+                        </article>
+
+                        <article class="timeline-item" data-reveal>
+                            <span class="timeline-dot"></span>
+                            <div class="timeline-card glass">
+                                <span class="date-pill">Okt 2021 — Okt 2022</span>
+                                <h3>PT Info Optima Komputasi</h3>
+                                <p class="t-location"><i class="fas fa-map-marker-alt"></i> Tangerang Selatan, Indonesia</p>
+                                <p class="t-role">Sales Executive</p>
+                                <p>Mengidentifikasi prospek baru dan membangun hubungan dengan pelanggan. Melakukan presentasi, negosiasi, dan closing penjualan sesuai kebutuhan pelanggan. Memberikan layanan purna jual, menangani keluhan, dan menjaga hubungan baik dengan pelanggan untuk meningkatkan loyalitas dan kepuasan.</p>
+                            </div>
+                        </article>
+
+                        <article class="timeline-item" data-reveal>
+                            <span class="timeline-dot"></span>
+                            <div class="timeline-card glass">
+                                <span class="date-pill">Okt 2019 — Sep 2021</span>
+                                <h3>PT Menaratama Samudera Indah</h3>
+                                <p class="t-location"><i class="fas fa-map-marker-alt"></i> Jakarta Pusat, Indonesia</p>
+                                <p class="t-role">Safety Officer</p>
+                                <p>Melakukan inspeksi peralatan keselamatan dan memastikan kepatuhan terhadap prosedur keamanan di kapal. Memberikan pelatihan kepada awak kapal mengenai tindakan darurat dan prosedur evakuasi. Mengidentifikasi potensi bahaya, menyelidiki kecelakaan, dan menerapkan langkah pencegahan untuk mengurangi risiko.</p>
+                            </div>
+                        </article>
+                    </div>
+
+                    <!-- Pendidikan -->
+                    <div class="edu-grid">
+                        <article class="edu-card glass" data-reveal>
+                            <span class="icon-tile tile-violet"><i class="fas fa-graduation-cap"></i></span>
+                            <div>
+                                <span class="date-pill">2022 — Sekarang</span>
+                                <h3>Universitas Pamulang</h3>
+                                <p>S1 Sistem Informasi — IPK 3,75</p>
+                            </div>
+                        </article>
+                        <article class="edu-card glass" data-reveal>
+                            <span class="icon-tile tile-cyan"><i class="fas fa-ship"></i></span>
+                            <div>
+                                <span class="date-pill">2014 — 2017</span>
+                                <h3>SMK Negeri 3 Pandeglang</h3>
+                                <p>Nautika Kapal Penangkap Ikan — Nilai 80</p>
+                            </div>
+                        </article>
+                    </div>
+                </div>
+            </section>
+
+            <!-- ===== Layanan ===== -->
+            <section class="section" id="layanan">
+                <div class="container">
+                    <div class="section-head" data-reveal>
+                        <span class="eyebrow">04 — Layanan</span>
+                        <h2>Layanan <span class="text-gradient">Saya</span></h2>
+                        <p class="section-desc">Solusi digital dan teknis untuk kebutuhan bisnis Anda.</p>
+                    </div>
+
+                    <div class="service-grid">
+                        <article class="service-card glass spotlight" data-reveal>
+                            <span class="icon-tile tile-violet"><i class="fas fa-paint-brush"></i></span>
+                            <h3>Desain Web</h3>
+                            <p>Menyediakan desain website yang menarik dan responsif sesuai kebutuhan klien.</p>
+                        </article>
+                        <article class="service-card glass spotlight" data-reveal>
+                            <span class="icon-tile tile-cyan"><i class="fas fa-code"></i></span>
+                            <h3>Pengembangan Web</h3>
+                            <p>Mengembangkan website dengan teknologi terbaru untuk performa dan fungsionalitas optimal.</p>
+                        </article>
+                        <article class="service-card glass spotlight" data-reveal>
+                            <span class="icon-tile tile-emerald"><i class="fas fa-bullhorn"></i></span>
+                            <h3>Pemasaran Digital</h3>
+                            <p>Membantu mempromosikan produk dan layanan melalui strategi pemasaran digital yang efektif dan terukur.</p>
+                        </article>
+                        <article class="service-card glass spotlight" data-reveal>
+                            <span class="icon-tile tile-amber"><i class="fas fa-tools"></i></span>
+                            <h3>IT Support</h3>
+                            <p>Troubleshooting sistem komputer, perangkat keras dan lunak, agar operasional bisnis tidak terhenti.</p>
+                        </article>
+                    </div>
+                </div>
+            </section>
+
+            <!-- ===== Proyek ===== -->
+            <section class="section" id="proyek">
+                <div class="container">
+                    <div class="section-head" data-reveal>
+                        <span class="eyebrow">05 — Proyek</span>
+                        <h2>Proyek <span class="text-gradient">Pilihan</span></h2>
+                    </div>
+
+                    <div class="project-grid">
+                        <article class="project-card glass" data-reveal>
+                            <div class="project-visual visual-code" aria-hidden="true">
+                                <div class="browser-bar"><i></i><i></i><i></i><span>sistem-wifi.powertel</span></div>
+                                <div class="code-lines"><span style="--w:72%"></span><span style="--w:48%"></span><span style="--w:84%"></span><span style="--w:36%"></span><span style="--w:62%"></span></div>
+                            </div>
+                            <div class="project-body">
+                                <h3>Sistem Informasi Pengajuan Pemasangan WiFi</h3>
+                                <p>Sistem web internal di PT Powertel untuk manajemen data pengguna dan pelaporan pengajuan, dikembangkan dengan metode Agile.</p>
+                                <ul class="tags"><li>PHP</li><li>MySQL</li><li>Agile</li></ul>
+                            </div>
+                        </article>
+
+                        <article class="project-card glass" data-reveal>
+                            <div class="project-visual visual-site" aria-hidden="true">
+                                <div class="browser-bar"><i></i><i></i><i></i><span>galih-tech.my.id</span></div>
+                                <div class="site-mock"><span class="mock-title"></span><span class="mock-line" style="--w:64%"></span><span class="mock-line" style="--w:44%"></span><span class="mock-btn"></span></div>
+                            </div>
+                            <div class="project-body">
+                                <h3>Website CV Interaktif</h3>
+                                <p>Website CV online ini — dirancang dan dibangun dari nol dengan HTML, CSS, dan JavaScript, lengkap dengan daftar harga layanan.</p>
+                                <ul class="tags"><li>HTML</li><li>CSS</li><li>JavaScript</li></ul>
+                                <a class="project-link" href="https://galih-tech.my.id" target="_blank" rel="noopener noreferrer">Kunjungi situs <i class="fas fa-external-link-alt"></i></a>
+                            </div>
+                        </article>
+
+                        <article class="project-card project-cta" data-reveal>
+                            <span class="icon-tile tile-violet"><i class="fas fa-rocket"></i></span>
+                            <h3>Punya ide proyek?</h3>
+                            <p>Website CV, company profile, atau website sekolah — mari diskusikan kebutuhan Anda.</p>
+                            <a class="btn btn-primary" href="#kontak"><i class="fas fa-paper-plane"></i> Mulai Diskusi</a>
+                        </article>
+                    </div>
+                </div>
+            </section>
+
+            <!-- ===== Harga ===== -->
+            <section class="section" id="harga">
+                <div class="container">
+                    <div class="section-head" data-reveal>
+                        <span class="eyebrow">06 — Harga</span>
+                        <h2>Daftar Harga <span class="text-gradient">Layanan</span></h2>
+                        <p class="section-desc">Pilih kategori website, lalu paket yang sesuai kebutuhan Anda.</p>
+                    </div>
+
+                    <div class="pricing-tabs" role="tablist" aria-label="Kategori website" data-reveal>
+                        <button class="tab-btn is-active" role="tab" id="tab-cv" aria-selected="true" aria-controls="panel-cv" data-tab="cv" type="button">Website CV</button>
+                        <button class="tab-btn" role="tab" id="tab-company" aria-selected="false" aria-controls="panel-company" data-tab="company" type="button">Company Profile</button>
+                        <button class="tab-btn" role="tab" id="tab-sekolah" aria-selected="false" aria-controls="panel-sekolah" data-tab="sekolah" type="button">Website Sekolah</button>
+                    </div>
+
+                    <div class="tab-panel is-active" id="panel-cv" role="tabpanel" aria-labelledby="tab-cv">
+                        <div class="price-grid">
+                            <article class="price-card glass">
+                                <h3>Basic CV Web</h3>
+                                <p class="price">Rp 350.000</p>
+                                <ul>
+                                    <li><i class="fas fa-check"></i> 1 halaman profil (template)</li>
+                                    <li><i class="fas fa-check"></i> Link media sosial</li>
+                                    <li><i class="fas fa-check"></i> 1 revisi</li>
                                 </ul>
-                            </div>
-                        </div>
-                        <div class="row portfolio-container">
-                            <div class="col-lg-4 col-md-6 portfolio-item web-des">
-                                <div class="portfolio-wrap">
-                                    <figure>
-                                        <img src="img/portfolio-1.jpg" class="img-fluid" alt="">
-                                        <a href="img/portfolio-1.jpg" data-lightbox="portfolio" data-title="Project Name" class="link-preview" title="Preview"><i class="fa fa-eye"></i></a>
-                                        <a href="#" class="link-details" title="More Details"><i class="fa fa-link"></i></a>
-                                        <a class="portfolio-title" href="#">Project Name <span>Web Design</span></a>
-                                    </figure>
-                                </div>
-                            </div>
-
-                            <div class="col-lg-4 col-md-6 portfolio-item web-des">
-                                <div class="portfolio-wrap">
-                                    <figure>
-                                        <img src="img/portfolio-2.jpg" class="img-fluid" alt="">
-                                        <a href="img/portfolio-2.jpg" class="link-preview" data-lightbox="portfolio" data-title="Project Name" title="Preview"><i class="fa fa-eye"></i></a>
-                                        <a href="#" class="link-details" title="More Details"><i class="fa fa-link"></i></a>
-                                        <a class="portfolio-title" href="#">Project Name <span>Web Design</span></a>
-                                    </figure>
-                                </div>
-                            </div>
-
-                            <div class="col-lg-4 col-md-6 portfolio-item web-dev">
-                                <div class="portfolio-wrap">
-                                    <figure>
-                                        <img src="img/portfolio-3.jpg" class="img-fluid" alt="">
-                                        <a href="img/portfolio-3.jpg" class="link-preview" data-lightbox="portfolio" data-title="Project Name" title="Preview"><i class="fa fa-eye"></i></a>
-                                        <a href="#" class="link-details" title="More Details"><i class="fa fa-link"></i></a>
-                                        <a class="portfolio-title" href="#">Project Name <span>Web Development</span></a>
-                                    </figure>
-                                </div>
-                            </div>
-
-                            <div class="col-lg-4 col-md-6 portfolio-item web-dev">
-                                <div class="portfolio-wrap">
-                                    <figure>
-                                        <img src="img/portfolio-4.jpg" class="img-fluid" alt="">
-                                        <a href="img/portfolio-4.jpg" class="link-preview" data-lightbox="portfolio" data-title="Project Name" title="Preview"><i class="fa fa-eye"></i></a>
-                                        <a href="#" class="link-details" title="More Details"><i class="fa fa-link"></i></a>
-                                        <a class="portfolio-title" href="#">Project Name <span>Web Development</span></a>
-                                    </figure>
-                                </div>
-                            </div>
-
-                            <div class="col-lg-4 col-md-6 portfolio-item dig-mar">
-                                <div class="portfolio-wrap">
-                                    <figure>
-                                        <img src="img/portfolio-5.jpg" class="img-fluid" alt="">
-                                        <a href="img/portfolio-5.jpg" class="link-preview" data-lightbox="portfolio" data-title="Project Name" class="link-preview" title="Preview"><i class="fa fa-eye"></i></a>
-                                        <a href="#" class="link-details" title="More Details"><i class="fa fa-link"></i></a>
-                                        <a class="portfolio-title" href="#">Project Name <span>Digital Marketing</span></a>
-                                    </figure>
-                                </div>
-                            </div>
-
-                            <div class="col-lg-4 col-md-6 portfolio-item dig-mar">
-                                <div class="portfolio-wrap">
-                                    <figure>
-                                        <img src="img/portfolio-6.jpg" class="img-fluid" alt="">
-                                        <a href="img/portfolio-6.jpg" class="link-preview" data-lightbox="portfolio" data-title="Project Name" class="link-preview" title="Preview"><i class="fa fa-eye"></i></a>
-                                        <a href="#" class="link-details" title="More Details"><i class="fa fa-link"></i></a>
-                                        <a class="portfolio-title" href="#">Project Name <span>Digital Marketing</span></a>
-                                    </figure>
-                                </div>
-                            </div>
+                                <a class="btn btn-ghost btn-block" href="mailto:galihscorpio3@gmail.com?subject=Pesan%20Paket%20Basic%20CV%20Web">Pesan Paket Ini</a>
+                            </article>
+                            <article class="price-card glass price-popular">
+                                <span class="popular-badge">Paling Populer</span>
+                                <h3>Pro CV Web</h3>
+                                <p class="price">Rp 750.000</p>
+                                <ul>
+                                    <li><i class="fas fa-check"></i> Desain semi-custom</li>
+                                    <li><i class="fas fa-check"></i> Portofolio &amp; download CV PDF</li>
+                                    <li><i class="fas fa-check"></i> Tombol WhatsApp</li>
+                                    <li><i class="fas fa-check"></i> 2 revisi</li>
+                                </ul>
+                                <a class="btn btn-primary btn-block" href="mailto:galihscorpio3@gmail.com?subject=Pesan%20Paket%20Pro%20CV%20Web">Pesan Paket Ini</a>
+                            </article>
+                            <article class="price-card glass">
+                                <h3>Premium CV Web</h3>
+                                <p class="price">Rp 1.100.000</p>
+                                <ul>
+                                    <li><i class="fas fa-check"></i> Desain full custom</li>
+                                    <li><i class="fas fa-check"></i> Halaman portofolio interaktif + form kontak</li>
+                                    <li><i class="fas fa-check"></i> SEO dasar</li>
+                                    <li><i class="fas fa-check"></i> Revisi bebas (30 hari)</li>
+                                </ul>
+                                <a class="btn btn-ghost btn-block" href="mailto:galihscorpio3@gmail.com?subject=Pesan%20Paket%20Premium%20CV%20Web">Pesan Paket Ini</a>
+                            </article>
                         </div>
                     </div>
-                </div>
-                <!-- Portfolio Start -->
-                
-                <!-- Review Start -->
-                <div class="review" id="review" style="display:none;">
-                    <div class="content-inner">
-                        <div class="content-header">
-                            <h2>Review</h2>
-                        </div>
-                        <div class="row align-items-center review-slider">
-                            <div class="col-md-12">
-                                <div class="review-slider-item">
-                                    <div class="review-text">
-                                        <p>
-                                            Lorem ipsum dolor sit amet, consectetur adipiscing elit. Sed eu suscipit orci. Donec molestie velit id libero blandit, quis suscipit urna suscipit. Donec aliquet erat eu lacinia iaculis. Ut tempor tellus eu sem pharetra feugiat.
-                                        </p>
-                                    </div>
-                                    <div class="review-img">
-                                        <img src="img/review-1.jpg" alt="Image">
-                                        <div class="review-name">
-                                            <h3>Client Name</h3>
-                                            <p>Profession</p>
-                                        </div>
-                                    </div>
-                                </div>
-                            </div>
-                            <div class="col-md-12">
-                                <div class="review-slider-item">
-                                    <div class="review-text">
-                                        <p>
-                                            Lorem ipsum dolor sit amet, consectetur adipiscing elit. Sed eu suscipit orci. Donec molestie velit id libero blandit, quis suscipit urna suscipit. Donec aliquet erat eu lacinia iaculis. Ut tempor tellus eu sem pharetra feugiat.
-                                        </p>
-                                    </div>
-                                    <div class="review-img">
-                                        <img src="img/review-2.jpg" alt="Image">
-                                        <div class="review-name">
-                                            <h3>Client Name</h3>
-                                            <p>Profession</p>
-                                        </div>
-                                    </div>
-                                </div>
-                            </div>
-                            <div class="col-md-12">
-                                <div class="review-slider-item">
-                                    <div class="review-text">
-                                        <p>
-                                            Lorem ipsum dolor sit amet, consectetur adipiscing elit. Sed eu suscipit orci. Donec molestie velit id libero blandit, quis suscipit urna suscipit. Donec aliquet erat eu lacinia iaculis. Ut tempor tellus eu sem pharetra feugiat.
-                                        </p>
-                                    </div>
-                                    <div class="review-img">
-                                        <img src="img/review-3.jpg" alt="Image">
-                                        <div class="review-name">
-                                            <h3>Client Name</h3>
-                                            <p>Profession</p>
-                                        </div>
-                                    </div>
-                                </div>
-                            </div>
-                        </div>
-                    </div>
-                </div>
-                <!-- Review End -->
-                
-                <!-- Contact Start -->
-                <div class="contact" id="contact">
-                    <div class="content-inner">
-                        <div class="content-header">
-                            <h2>Kontak</h2>
-                        </div>
-                        <div class="row align-items-center">
-                            <div class="col-md-6">
-                                <div class="contact-info">
-                                    <p><i class="fa fa-user"></i>Galih Ginanjar</p>
-                                    <p><i class="fa fa-tag"></i>IT Support & Developer</p>
-                                    <p><i class="fa fa-envelope"></i><a href="mailto:galihscorpio3@gmail.com">galihscorpio3@gmail.com</a></p>
-                                    <p><i class="fa fa-phone"></i><a href="tel:+6283877101389">+62 838-7710-1389</a></p>
-                                    <p><i class="fa fa-map-marker"></i>Lengkong Gudang Timur, BSD, Tangerang Selatan</p>
-                                    <div class="social">
-                                        <a class="btn" href="https://twitter.com/9alih9on9li" target="_blank" rel="noopener noreferrer"><i class="fab fa-twitter"></i></a>
-                                        <a class="btn" href="https://www.facebook.com/galih.naxreggae.1/?locale=id_ID" target="_blank" rel="noopener noreferrer"><i class="fab fa-facebook-f"></i></a>
-                                        <a class="btn" href="https://www.linkedin.com/in/galih-ginanjar-984374179" target="_blank" rel="noopener noreferrer"><i class="fab fa-linkedin-in"></i></a>
-                                        <a class="btn" href="https://www.instagram.com/galih_ginanjar_/" target="_blank" rel="noopener noreferrer"><i class="fab fa-instagram"></i></a>
-                                        <a class="btn" href="https://www.youtube.com/@galih_gina" target="_blank" rel="noopener noreferrer"><i class="fab fa-youtube"></i></a>
-                                    </div>
-                                </div>
-                            </div>
-                            <div class="col-md-6">
-                                <div class="form">
-                                    <form id="contactForm" method="POST" action="https://formspree.io/f/mldbpbja">
-                                        <div class="form-row">
-                                            <div class="form-group col-md-6">
-                                                <input type="text" name="name" class="form-control" placeholder="Nama Anda" required />
-                                            </div>
-                                            <div class="form-group col-md-6">
-                                                <input type="email" name="email" class="form-control" placeholder="Email Anda" required />
-                                            </div>
-                                        </div>
-                                        <div class="form-group">
-                                            <input type="text" name="subject" class="form-control" placeholder="Subjek" required />
-                                        </div>
-                                        <div class="form-group">
-                                            <textarea name="message" class="form-control" rows="5" placeholder="Tulis pesan Anda..." required></textarea>
-                                        </div>
-                                        <div><button class="btn" type="submit"><i class="fa fa-paper-plane"></i> Kirim Pesan</button></div>
-                                    </form>
 
-                                    <script>
-                                        document.getElementById('contactForm').addEventListener('submit', function(event) {
-                                            event.preventDefault();
-                                            const form = event.target;
-                                            const data = new FormData(form);
-                                            fetch(form.action, {
-                                                method: form.method,
-                                                body: data,
-                                                headers: {
-                                                    'Accept': 'application/json'
-                                                }
-                                            }).then(response => {
-                                                if (response.ok) {
-                                                    Swal.fire({
-                                                        icon: 'success',
-                                                        title: 'Email terkirim',
-                                                        text: 'Terima kasih telah menghubungi saya!',
-                                                    });
-                                                    form.reset();
-                                                } else {
-                                                    Swal.fire({
-                                                        icon: 'error',
-                                                        title: 'Gagal mengirim email',
-                                                        text: 'Silakan coba lagi nanti.',
-                                                    });
-                                                }
-                                            }).catch(() => {
-                                                Swal.fire({
-                                                    icon: 'error',
-                                                    title: 'Gagal mengirim email',
-                                                    text: 'Silakan coba lagi nanti.',
-                                                });
-                                            });
-                                        });
-                                    </script>
-                                </div>
-                            </div>
+                    <div class="tab-panel" id="panel-company" role="tabpanel" aria-labelledby="tab-company" hidden>
+                        <div class="price-grid">
+                            <article class="price-card glass">
+                                <h3>Basic Company</h3>
+                                <p class="price">Rp 1.200.000</p>
+                                <ul>
+                                    <li><i class="fas fa-check"></i> 3 halaman (Home, Tentang, Kontak)</li>
+                                    <li><i class="fas fa-check"></i> Template desain</li>
+                                    <li><i class="fas fa-check"></i> 1 revisi</li>
+                                </ul>
+                                <a class="btn btn-ghost btn-block" href="mailto:galihscorpio3@gmail.com?subject=Pesan%20Paket%20Basic%20Company">Pesan Paket Ini</a>
+                            </article>
+                            <article class="price-card glass price-popular">
+                                <span class="popular-badge">Paling Populer</span>
+                                <h3>Pro Company</h3>
+                                <p class="price">Rp 2.100.000</p>
+                                <ul>
+                                    <li><i class="fas fa-check"></i> 5 halaman (Home, Tentang, Layanan, Galeri, Kontak)</li>
+                                    <li><i class="fas fa-check"></i> Form kontak &amp; Google Maps</li>
+                                    <li><i class="fas fa-check"></i> SEO dasar</li>
+                                    <li><i class="fas fa-check"></i> 2 revisi</li>
+                                </ul>
+                                <a class="btn btn-primary btn-block" href="mailto:galihscorpio3@gmail.com?subject=Pesan%20Paket%20Pro%20Company">Pesan Paket Ini</a>
+                            </article>
+                            <article class="price-card glass">
+                                <h3>Premium Company</h3>
+                                <p class="price">Rp 3.300.000</p>
+                                <ul>
+                                    <li><i class="fas fa-check"></i> 6–10 halaman + blog</li>
+                                    <li><i class="fas fa-check"></i> Desain full custom + CMS</li>
+                                    <li><i class="fas fa-check"></i> Copywriting ringan</li>
+                                    <li><i class="fas fa-check"></i> Revisi bebas (30 hari)</li>
+                                </ul>
+                                <a class="btn btn-ghost btn-block" href="mailto:galihscorpio3@gmail.com?subject=Pesan%20Paket%20Premium%20Company">Pesan Paket Ini</a>
+                            </article>
                         </div>
                     </div>
-                </div>
-                <!-- Contact End -->
-                
-                <!-- Footer Start -->
-                <div class="footer">
-                    <div class="content-inner">
-                        <div class="row align-items-center">
-                            <div class="col-md-6">
-                               <p class="footer-white-text">&copy; <span id="currentYear">2025</span> <a href="#header">Curriculum Vitae Galih Ginanjar</a> – Seluruh hak cipta dilindungi.</p>
-                            </div>
-                            <div class="col-md-6" style="display: flex; align-items: center; justify-content: flex-end; gap: 10px;">
-                                <p class="footer-white-text" style="margin: 0;">Powered by <a href="">Galih Ginanjar</a></p>
-                            </div>
-                                <div id="visitorCounterAfterFooter" style="text-align: center; margin: 10px 0; color: #222222; font-size: 14px;">
-                                                                                                <script type="text/javascript" src="https://www.freevisitorcounters.com/en/home/counter/1340580/t/2"></script>
+
+                    <div class="tab-panel" id="panel-sekolah" role="tabpanel" aria-labelledby="tab-sekolah" hidden>
+                        <div class="price-grid">
+                            <article class="price-card glass">
+                                <h3>Basic Sekolah</h3>
+                                <p class="price">Rp 1.800.000</p>
+                                <ul>
+                                    <li><i class="fas fa-check"></i> 4 halaman (Beranda, Profil, Galeri, Kontak)</li>
+                                    <li><i class="fas fa-check"></i> Template edukasi</li>
+                                    <li><i class="fas fa-check"></i> 1 revisi</li>
+                                </ul>
+                                <a class="btn btn-ghost btn-block" href="mailto:galihscorpio3@gmail.com?subject=Pesan%20Paket%20Basic%20Sekolah">Pesan Paket Ini</a>
+                            </article>
+                            <article class="price-card glass price-popular">
+                                <span class="popular-badge">Paling Populer</span>
+                                <h3>Pro Sekolah</h3>
+                                <p class="price">Rp 2.900.000</p>
+                                <ul>
+                                    <li><i class="fas fa-check"></i> 6–8 halaman (Berita, Agenda, PPDB Online)</li>
+                                    <li><i class="fas fa-check"></i> Admin panel dasar</li>
+                                    <li><i class="fas fa-check"></i> Galeri &amp; dokumen</li>
+                                    <li><i class="fas fa-check"></i> 3 revisi</li>
+                                </ul>
+                                <a class="btn btn-primary btn-block" href="mailto:galihscorpio3@gmail.com?subject=Pesan%20Paket%20Pro%20Sekolah">Pesan Paket Ini</a>
+                            </article>
+                            <article class="price-card glass">
+                                <h3>Premium Sekolah</h3>
+                                <p class="price">Rp 4.500.000</p>
+                                <ul>
+                                    <li><i class="fas fa-check"></i> Fitur lengkap: berita, kalender, galeri, PPDB, dll</li>
+                                    <li><i class="fas fa-check"></i> CMS multi-user</li>
+                                    <li><i class="fas fa-check"></i> Dashboard admin custom</li>
+                                    <li><i class="fas fa-check"></i> Revisi bebas (30 hari)</li>
+                                </ul>
+                                <a class="btn btn-ghost btn-block" href="mailto:galihscorpio3@gmail.com?subject=Pesan%20Paket%20Premium%20Sekolah">Pesan Paket Ini</a>
+                            </article>
+                        </div>
+                    </div>
+
+                    <div class="price-notes glass" data-reveal>
+                        <h3>Catatan</h3>
+                        <ul>
+                            <li>Harga belum termasuk biaya domain &amp; hosting.</li>
+                            <li>Hosting dan domain dapat disediakan sesuai kebutuhan dengan biaya tambahan.</li>
+                            <li>Estimasi waktu pengerjaan bervariasi berdasarkan paket.</li>
+                        </ul>
                     </div>
                 </div>
+            </section>
+
+            <!-- ===== Kontak ===== -->
+            <section class="section" id="kontak">
+                <div class="container">
+                    <div class="section-head" data-reveal>
+                        <span class="eyebrow">07 — Kontak</span>
+                        <h2>Mari <span class="text-gradient">Terhubung</span></h2>
+                        <p class="section-desc">Ada proyek, peluang kerja, atau sekadar ingin menyapa? Kirim pesan — saya balas secepatnya.</p>
+                    </div>
+
+                    <div class="contact-grid">
+                        <div class="contact-info-list">
+                            <a class="contact-item glass" href="mailto:galihscorpio3@gmail.com" data-reveal>
+                                <span class="icon-tile tile-violet"><i class="fas fa-envelope"></i></span>
+                                <span><small>Email</small><strong>galihscorpio3@gmail.com</strong></span>
+                                <i class="fas fa-arrow-right contact-arrow"></i>
+                            </a>
+                            <a class="contact-item glass" href="https://wa.me/6283877101389" target="_blank" rel="noopener noreferrer" data-reveal>
+                                <span class="icon-tile tile-emerald"><i class="fab fa-whatsapp"></i></span>
+                                <span><small>WhatsApp</small><strong>+62 838-7710-1389</strong></span>
+                                <i class="fas fa-arrow-right contact-arrow"></i>
+                            </a>
+                            <a class="contact-item glass" href="tel:+6283877101389" data-reveal>
+                                <span class="icon-tile tile-cyan"><i class="fas fa-phone-alt"></i></span>
+                                <span><small>Telepon</small><strong>+62 838-7710-1389</strong></span>
+                                <i class="fas fa-arrow-right contact-arrow"></i>
+                            </a>
+                            <div class="contact-item glass static" data-reveal>
+                                <span class="icon-tile tile-amber"><i class="fas fa-map-marker-alt"></i></span>
+                                <span><small>Lokasi</small><strong>Lengkong Gudang Timur, BSD, Tangerang Selatan</strong></span>
+                            </div>
+
+                            <div class="social-row" data-reveal aria-label="Media sosial">
+                                <a href="https://twitter.com/9alih9on9li" target="_blank" rel="noopener noreferrer" aria-label="Twitter"><i class="fab fa-twitter"></i></a>
+                                <a href="https://www.facebook.com/galih.naxreggae.1/?locale=id_ID" target="_blank" rel="noopener noreferrer" aria-label="Facebook"><i class="fab fa-facebook-f"></i></a>
+                                <a href="https://www.linkedin.com/in/galih-ginanjar-984374179" target="_blank" rel="noopener noreferrer" aria-label="LinkedIn"><i class="fab fa-linkedin-in"></i></a>
+                                <a href="https://www.instagram.com/galih_ginanjar_/" target="_blank" rel="noopener noreferrer" aria-label="Instagram"><i class="fab fa-instagram"></i></a>
+                                <a href="https://www.youtube.com/@galih_gina" target="_blank" rel="noopener noreferrer" aria-label="YouTube"><i class="fab fa-youtube"></i></a>
+                            </div>
+                        </div>
+
+                        <form class="contact-form glass" id="contactForm" method="POST" action="https://formspree.io/f/mldbpbja" data-reveal>
+                            <div class="form-row">
+                                <div class="form-group">
+                                    <label class="sr-only" for="fName">Nama Anda</label>
+                                    <input id="fName" type="text" name="name" placeholder="Nama Anda" required>
+                                </div>
+                                <div class="form-group">
+                                    <label class="sr-only" for="fEmail">Email Anda</label>
+                                    <input id="fEmail" type="email" name="email" placeholder="Email Anda" required>
+                                </div>
+                            </div>
+                            <div class="form-group">
+                                <label class="sr-only" for="fSubject">Subjek</label>
+                                <input id="fSubject" type="text" name="subject" placeholder="Subjek" required>
+                            </div>
+                            <div class="form-group">
+                                <label class="sr-only" for="fMessage">Pesan Anda</label>
+                                <textarea id="fMessage" name="message" rows="5" placeholder="Tulis pesan Anda..." required></textarea>
+                            </div>
+                            <button class="btn btn-primary" type="submit"><i class="fas fa-paper-plane"></i> Kirim Pesan</button>
+                        </form>
+                    </div>
+                </div>
+            </section>
+        </main>
+
+        <!-- ===== Footer ===== -->
+        <footer class="footer">
+            <div class="container footer-inner">
+                <a class="logo" href="#beranda"><span class="logo-mark">G</span><span class="logo-text">Galih<span class="logo-dot">.</span></span></a>
+                <p>© <span id="currentYear">2026</span> Galih Ginanjar — Seluruh hak cipta dilindungi.</p>
+                <div class="visitor-counter" aria-label="Pengunjung">
+                    <script type="text/javascript" src="https://www.freevisitorcounters.com/en/home/counter/1340580/t/2"></script>
                 </div>
             </div>
-                <!-- Footer Start -->
-            </div>
-        </div>
-        
-        <!-- Back to Top -->
-        <a href="#" class="back-to-top"><i class="fa fa-angle-double-up"></i></a>
-        
-        <!-- JavaScript Libraries -->
-        <script src="https://code.jquery.com/jquery-3.4.1.min.js"></script>
-        <script src="https://stackpath.bootstrapcdn.com/bootstrap/4.4.1/js/bootstrap.bundle.min.js"></script>
-        <script src="lib/easing/easing.min.js"></script>
-        <script src="lib/slick/slick.min.js"></script>
-        <script src="lib/typed/typed.min.js"></script>
-        <script src="lib/waypoints/waypoints.min.js"></script>
-        <script src="lib/isotope/isotope.pkgd.min.js"></script>
-        <script src="lib/lightbox/js/lightbox.min.js"></script>
-        
-        <!-- Template Javascript -->
-        <script src="js/main.js"></script>
-        <script src="js/glass.js"></script>
+        </footer>
 
-        <!-- SweetAlert2 -->
+        <a href="#beranda" class="back-to-top" id="backToTop" aria-label="Kembali ke atas"><i class="fas fa-arrow-up"></i></a>
+
         <script src="https://cdn.jsdelivr.net/npm/sweetalert2@11"></script>
-
-        <!-- Visitor Counter Widget -->
-        
+        <script src="js/main.js"></script>
     </body>
 </html>
