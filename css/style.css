@@ -1238,7 +1238,7 @@ main {
     font-family: var(--font-head);
     font-size: 30px;
     font-weight: 700;
-    margin-bottom: 24px;
+    margin-bottom: 6px;
     background: var(--grad);
     -webkit-background-clip: text;
     background-clip: text;
@@ -1289,6 +1289,39 @@ main {
     background: var(--grad-btn);
     border-radius: 999px;
     box-shadow: 0 8px 20px rgba(8, 145, 178, .4);
+}
+
+.price-includes {
+    display: flex;
+    flex-wrap: wrap;
+    justify-content: center;
+    gap: 10px 28px;
+    margin-bottom: 34px;
+    font-size: 14px;
+    font-weight: 600;
+    color: var(--muted);
+    text-align: center;
+}
+
+.price-includes i {
+    color: var(--accent-emerald);
+    margin-right: 7px;
+}
+
+.price-for {
+    color: var(--muted);
+    font-size: 14px;
+    margin-bottom: 14px;
+}
+
+.price-time {
+    display: inline-flex;
+    align-items: center;
+    gap: 8px;
+    margin-bottom: 22px;
+    font-size: 13px;
+    font-weight: 700;
+    color: var(--accent-cyan);
 }
 
 .price-notes {
